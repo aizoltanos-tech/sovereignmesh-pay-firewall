@@ -1,0 +1,1 @@
+See local artifacts for full daemon - sanitized public note: full source managed offline/private. Daemon implements entropy monitoring, QTP simulation, deontic engine.

@@ -1,27 +1,27 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-**Current version: QPF v577**
+**Current version: QPF v578**
 
 Nativní prediktivní zabezpečovací software / firewall pro globální bankovní a platební infrastrukturu.
 
-## Klíčové vlastnosti v577
-- Multi-Horizon Predictive (horizon 11) + QSIL Informační logika
-- HoL Isolation awareness (stream isolation)
-- Shannon entropy monitoring + observer effect detection
-- Deontic policy engine + epistemic verification
-- Simulovaná kvantová provázanost (Bell correlation)
-- USB deploy < 30 min na komerčním Linux hardware
-- nftables integrace
+## Features (v578)
+- Enhanced Multi-Horizon Predictive (horizon 12)
+- QTP Quantum Telemetry Protocol simulation (Bell state |Φ⁺⟩, Hadamard/CNOT conceptual, superdense)
+- QSIL Informační logika + epistemic verification
+- HoL Isolation awareness
+- Volatility-aware risk + observer effect detection (Shannon entropy)
+- Deontic policy engine
+- Wave-function collapse on anomaly
+- USB deploy < 30 min on commercial Linux (Ubuntu/Debian/RHEL)
+- Target processing latency < 10 µs
 
-## Soubory
-- `sovereignmesh_firewall_v577.py` – hlavní daemon
-- `install_usb_v577.sh` – USB instalační skript
-- Úřední protokol: SovereignMesh_Pay_QPF_v577_Uredni_Protokol_QTP_QSIL.pdf
+## Deployment
+Full daemon, USB installer and official Czech protocol (úřední záznam) are available offline.
 
-## Instalace
-```bash
-chmod +x install_usb_v577.sh
-sudo ./install_usb_v577.sh
-```
+Public repo contains sanitized references only. Internal algorithms managed privately.
 
-Úřední záznam a plný daemon jsou k dispozici offline / v artifacts.
+Version tag: v578 (QTP + QSIL enrichment + multi-horizon 12)
+
+## Previous
+- v577: horizon 11
+- v576, v575, ...
