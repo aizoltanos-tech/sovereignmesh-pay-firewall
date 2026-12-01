@@ -1,4 +1,4 @@
-# SovereignMesh-Pay Predictive Security Firewall
+# SovereignMesh-Pay Predictive Security Firewall QPF v574
 
 Nativni prediktivni zabezpecovaci software pro globalni bankovni infrastrukturu.
 
@@ -9,11 +9,11 @@ chmod +x install_usb.sh
 ./install_usb.sh
 ```
 
-## Funkce
-- Shannon entropy anomaly detection
-- Deontic policy engine
+## Funkce v574
+- QTP Quantum Telemetry Protocol (simulovana provazanost + observer effect)
+- Shannon entropy anomaly detection s wave-function collapse
+- Deontic policy engine + QSIL compliance
 - nftables integration
-- QSIL-inspired logging
-- PQC-ready architecture
+- USB deploy <30 min na komercnim Linux
 
-Viz Protokol_o_nasazeni pro uradni dokumentaci.
+Uredni cesky protokol dostupny offline / v artefaktech.
