@@ -2,20 +2,23 @@
 
 Nativní prediktivní zabezpečovací software / firewall pro bankovní a platební infrastrukturu.
 
-**Aktuální verze: QPF v580**
+**Aktuální verze: QPF v581**
 
-- Multi-Horizon Predictive (horizon=32)
-- QTP Quantum Telemetry Protocol (Bell |Φ⁺⟩ sim + superdense coding + observer effect)
-- QSIL Informační logika + Deontic Engine
+- Multi-Node Quantum Mesh Entanglement (Bell |Φ⁺⟩ na 4 uzlech)
+- Adaptive Multi-Horizon Predictive (horizon adaptive 16–64 podle volatility)
+- Advanced QSIL Informační logika + Epistemic Verification + Deontic Engine
+- QTP Quantum Telemetry Protocol (superdense coding + observer effect collapse)
 - HoL Isolation + Dashboard Telemetry
 - Volatility-aware risk
-- Nasazení z USB do 30 minut na komerční Linux (systemd)
+- Nasazení z USB do 15–30 minut na komerční Linux (systemd)
 
 ## Nasazení
 ```bash
-sudo bash install_usb_v580.sh
+sudo bash install_usb_v581.sh
 ```
 
-Daemon: `sovereignmesh_firewall_v580.py`
+Daemon: `sovereignmesh_firewall_v581.py`
 
-Úřední protokol je dostupný offline.
+Úřední protokol: SovereignMesh_Pay_QPF_v581_Uredni_Protokol_QTP_QSIL.pdf (offline / artifacts).
+
+GitHub: https://github.com/aizoltanos-tech/sovereignmesh-pay-firewall
