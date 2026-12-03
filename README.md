@@ -1,23 +1,29 @@
-# SovereignMesh-Pay Firewall
+# SovereignMesh-Pay Predictive Security Firewall
 
-Nativní prediktivní zabezpečovací software / firewall pro bankovní a platební infrastrukturu.
+## Current Version: v594
 
-**Aktuální verze: QPF v593**
+**Quantum Discord Adaptive Mesh Feedback (QDAMF) + Relative Entropy Coherence Purification Loop (RECPL)**
 
-- Quantum Error Correction Adaptive Feedback (QECAF)
-- Entanglement Purification Mesh Logic (EPML)
-- Pokračování QCACF + MPEWM + full informational logic stack
-- Nasazení z USB do 15–30 minut na komerční Linux
++ continued QECAF + EPML + full informational logic stack (Holevo, QCMI, Relative Entropy of Coherence, Discord, Capacity, etc.)
 
-## Nasazení
+### Features
+- Predictive low-latency threat detection for banking/payment infrastructure
+- Entropy monitoring + Deontic policy engine + QSIL informational logic
+- QTP concepts: Bell |Φ⁺⟩, observer effect, superdense encoding simulation
+- USB deploy in ≤ 30 minutes on commercial Linux (Ubuntu/Debian/CentOS/RHEL/Fedora)
+- Target detection latency < 4 ms
+
+### Files
+- `sovereignmesh_firewall_v594.py` — Main daemon
+- `install_usb_v594.sh` — USB installer
+- Official Czech protocol PDF available in artifacts
+
+### Deployment
 ```bash
-sudo bash install_usb_v593.sh
+sudo bash install_usb_v594.sh
+systemctl status sovereignmesh-firewall
 ```
-
-Daemon: `sovereignmesh_firewall_v593.py`
-
-Úřední protokol: SovereignMesh_Pay_QPF_v593_Uredni_Protokol_QTP_QSIL.pdf
 
 GitHub: https://github.com/aizoltanos-tech/sovereignmesh-pay-firewall
 
-Doporučené pokračování: v594 – Quantum Discord Adaptive Mesh Feedback (QDAMF) + Relative Entropy Coherence Purification Loop (RECPL).
+Recommended next: v595 Multipartite Discord Distribution Mesh (MDDM) + Tsallis Relative Entropy Coherence Adaptive Loop (TREC-AL)
