@@ -1,0 +1,1 @@
+See local artifact /workspace/artifacts/sovereignmesh_firewall_v638.py for full content. This is a placeholder commit reference; full daemon is maintained offline/private per project policy.
