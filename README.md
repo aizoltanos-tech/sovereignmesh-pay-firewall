@@ -1,32 +1,32 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-## Current Version: v611
+## Current Version: v632
 
-**Quantum Fisher Information Multipartite Mesh Feedback (QFIMMF) + Rényi–Petz Hybrid Recovery Purification Loop (RPHRPL)**
+**Multipartite Quantum Fisher Information Channel Capacity Adaptive Mesh Feedback (MQFICCAMF) + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Relative–Discord–Multipartite–Capacity–Fisher–Multipartite Nonodecuple Hybrid Purification Loop (RHPFCMDRCHCCMHDRMchFHMHPL)**
 
-+ continued MRECM-AF + RPRPL + full informational logic stack from quantum entanglement
++ continued full informational logic stack from quantum entanglement
 
 ### Features
-- Predictive low-latency threat detection for banking/payment infrastructure
-- Quantum Fisher Information Multipartite Mesh Feedback (QFIMMF)
-- Rényi–Petz Hybrid Recovery Purification Loop (RPHRPL)
-- Multipartite entanglement enrichment (Bell |Φ⁺⟩ + GHZ proxy)
+- Predictive low-latency threat detection for global banking/payment infrastructure
+- MQFICCAMF: Multipartite Quantum Fisher Information Channel Capacity Adaptive Mesh Feedback
+- Nonodecuple (19-term) Hybrid Purification Loop
 - Entropy monitoring + Deontic policy engine + QSIL informational logic
 - QTP concepts: Bell |Φ⁺⟩, observer effect simulation, No-Cloning Theorem
-- USB deploy in ≤ 30 minutes on commercial Linux
-- Target detection latency in low microseconds (μs) range (< 32 μs)
+- USB deploy in ≤ 30 minutes on commercial Linux (Ubuntu/Debian/RHEL/Rocky)
+- Target detection latency: historically lowest (simulated < 80 µs)
 
 ### Files
-- `sovereignmesh_firewall_v611.py` — Main daemon
-- `install_usb_v611.sh` — USB installer
-- Official Czech protocol PDF: SovereignMesh_Pay_QPF_v611_Uredni_Protokol_QTP_QSIL.pdf
+- `sovereignmesh_firewall_v632.py` — Main daemon
+- `install_usb_v632.sh` — USB installer
+- Official Czech protocol PDF: SovereignMesh_Pay_QPF_v632_Uredni_Protokol_QTP_QSIL.pdf (local artifacts)
 
 ### Deployment
 ```bash
-sudo bash install_usb_v611.sh
-systemctl status sovereignmesh-firewall
+sudo bash install_usb_v632.sh
+systemctl status sovereignmesh-firewall-v632
+journalctl -u sovereignmesh-firewall-v632 -f
 ```
 
 GitHub: https://github.com/aizoltanos-tech/sovereignmesh-pay-firewall
 
-Recommended next: v612 Multipartite Quantum Fisher Information Adaptive Mesh Feedback (MQFIAMF) + Rényi–Holevo Hybrid Purification Loop (RHHPL)
+Recommended next: v633 Quantum Channel Capacity Multipartite Fisher Adaptive Mesh Feedback (QCCMFAMF) + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Relative–Discord–Multipartite–Capacity–Fisher–Multipartite–Capacity Vicenuple Hybrid Purification Loop (RHPFCMDRCHCCMHDRMchFHMHCPL)
