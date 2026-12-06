@@ -1,0 +1,1 @@
+See local artifact /workspace/artifacts/sovereignmesh_firewall_v657.py for full content. This is a placeholder commit reference; full daemon is deployed offline via USB.
