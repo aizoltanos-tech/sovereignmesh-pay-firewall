@@ -1,12 +1,9 @@
-# SovereignMesh-Pay QPF
+# SovereignMesh-Pay QPF v655
 
-Current version: **v654**
+Quantum Fisher Information Multipartite Channel Capacity Mutual Adaptive Mesh Feedback (QFIMCCAMF) + Untricenuple+++ Hybrid Purification Loop with multipartite coherent information enrichment.
 
-Multipartite Quantum Channel Capacity Fisher Mutual Adaptive Mesh Feedback (MQCCFMAMF) + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Relative–Discord–Multipartite–Capacity–Fisher–Multipartite–Capacity–Multipartite–Fisher–Multipartite–Capacity–Multipartite Duovicenuple+++ Hybrid Purification Loop with multipartite discord enrichment.
+Deployable low-latency threat detection for banking infrastructure.
 
-Daemon: sovereignmesh_firewall_v654.py
-USB installer: install_usb_v654.sh
-Official Czech protocol: SovereignMesh_Pay_QPF_v654_Uredni_Protokol_QTP_QSIL.pdf (private/offline)
-
-Low-latency predictive firewall for banking infrastructure. Deployable from USB on commercial Linux in <30 min.
-Full informational logic stack from quantum entanglement integrated. Historically lowest detection latency.
+- Daemon: sovereignmesh_firewall_v655.py
+- USB install: install_usb_v655.sh (<30 min on commercial Linux)
+- Official Czech protocol: SovereignMesh_Pay_QPF_v655_Uredni_Protokol_QTP_QSIL.pdf
