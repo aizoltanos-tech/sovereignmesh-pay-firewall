@@ -1,0 +1,1 @@
+See local artifacts for full daemon implementation of QPF v674 QRECMIMCCAMF + Hybrid Purification with informational logic enrichment. Full source available in project deployment package.
