@@ -1,23 +1,19 @@
-# SovereignMesh-Pay Predictive Security Firewall
+# SovereignMesh-Pay QPF
 
-## Current Version: QPF v697
+Predictive security firewall for banking infrastructure using quantum entanglement concepts, entropy monitoring, and informational logic.
 
-**Quantum Channel Capacity Multipartite Conditional Mutual Information Adaptive Mesh Feedback (QCCMMCIMAMF)**
+## Latest: v699
 
-**Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Multipartite–Conditional–Fisher–Multipartite–Capacity Hybrid Purification Loop**
+**QDCREMAMF** – Quantum Discord Conditional Relative Entropy Multipartite Adaptive Mesh Feedback
 
-with multipartite channel capacity + conditional mutual information enrichment from quantum entanglement + full informational logic stack.
++ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Discord–Conditional Hybrid Purification Loop
+
+with multipartite relative entropy of coherence, conditional discord, quantum discord enrichment and full informational logic stack from quantum entanglement.
 
 ### Deployment
-- USB install script: `install_usb_v697.sh` (≤30 min on commercial Linux)
-- Daemon: `sovereignmesh_firewall_v697.py`
-- Official Czech protocol PDF: `SovereignMesh_Pay_QPF_v697_Uredni_Protokol_QTP_QSIL.pdf`
+- USB installable on commercial Linux in <30 min
+- Daemon: `sovereignmesh_firewall_v699.py`
+- Installer: `install_usb_v699.sh`
+- Official Czech protocol with diacritics: see artifacts
 
-### Features
-- Low-latency threat detection for global banking infrastructure
-- Entropy monitoring + deontic engine + PQC concepts
-- QTP/QSIL quantum telemetry integration
-- Zero-trust mesh overlay with multipartite channel capacity + conditional MI metrics
-- Informational logic stack enrichment from quantum entanglement
-
-GitHub: https://github.com/aizoltanos-tech/sovereignmesh-pay-firewall
+Zero-latency threat detection simulation via entanglement beacon and observer effect collapse.
