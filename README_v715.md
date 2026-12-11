@@ -1,7 +1,8 @@
 # SovereignMesh-Pay QPF v715
 
 Multipartite Quantum Relative Entropy of Discord Adaptive Mesh Feedback (MQREDAMF)
-+ continued full informational logic stack from quantum entanglement.
++ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–... Hybrid Purification Loop
+with multipartite relative entropy of discord enrichment from quantum entanglement.
 
 ## Deploy
 ```bash
