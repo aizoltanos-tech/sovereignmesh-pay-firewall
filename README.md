@@ -2,20 +2,22 @@
 
 Predictive security firewall for banking infrastructure using quantum entanglement concepts, entropy monitoring, and informational logic.
 
-## Latest: v708
+## Latest: v718
 
-**MQCMIMRECAMF** – Multipartite Quantum Conditional Mutual Information Relative Entropy of Coherence Adaptive Mesh Feedback
+**MQRECMIMDAMF** – Multipartite Quantum Relative Entropy of Coherence Mutual Information Discord Adaptive Mesh Feedback
 
-+ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Discord–Conditional–Fisher–Coherence–Entropy–Capacity–Mutual–Relative–Entropy–Conditional–Relative-Entropy-of-Coherence–Multipartite–Relative-Entropy-of-Coherence–Conditional-Mutual-Information–Multipartite Octodecuple+++++ Hybrid Purification Loop
++ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–... –Multipartite–Relative-Entropy-of-Coherence–Mutual-Information–Discord Octuple++++++ Hybrid Purification Loop
 
-with multipartite conditional mutual information + relative entropy of coherence + multipartite enrichment from quantum entanglement.
+with multipartite relative entropy of coherence + mutual information enrichment from quantum entanglement.
 
 ### Deployment
 - USB installable on commercial Linux in <30 min
-- Daemon: `sovereignmesh_firewall_v708.py`
-- Installer: `install_usb_v708.sh`
-- Official Czech protocol with diacritics: see artifacts
+- Daemon: `sovereignmesh_firewall_v718.py` (internal engine)
+- Installer: `install_usb_v718.sh`
+- Official Czech protocol with diacritics: private/offline
 
 Zero-latency threat detection simulation via entanglement beacon and observer effect collapse.
 
 Full informational logic stack continued from quantum entanglement (Bell states Φ⁺).
+
+**Note:** Internal algorithms and full source engines are managed offline / privately. Public repo holds version tracking and deploy helpers only.
