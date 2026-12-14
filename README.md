@@ -1,21 +1,20 @@
-# SovereignMesh-Pay QPF
+# SovereignMesh-Pay Predictive Security Firewall
 
-Predictive security firewall for banking infrastructure using quantum entanglement concepts, entropy monitoring, and informational logic.
+## Latest: QPF v745
 
-## Latest: v743
+**Multipartite Quantum Channel Capacity Mutual Fisher Adaptive Mesh Feedback (MQCCMFAMF)**
 
-**MQMIFCCAMF** – Multipartite Quantum Mutual Information Fisher Channel Capacity Adaptive Mesh Feedback
++ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite
 
-+ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite with multipartite Fisher information enrichment from quantum entanglement + full informational logic stack (QSIL).
+with multipartite mutual information enrichment from quantum entanglement
 
-### Deployment
-- USB installable on commercial Linux in <30 min
-- Daemon: sovereignmesh_firewall_v743.py (internal engine)
-- Installer: install_usb_v743.sh
-- Official Czech protocol with diacritics: private/offline
++ full informational logic stack (QSIL)
 
-Zero-latency threat detection simulation via entanglement beacon and observer effect collapse.
+### Files
+- `sovereignmesh_firewall_v745.py` - Daemon
+- `install_usb_v745.sh` - USB installer (<30 min on Linux)
+- Official Czech protocol PDF available in artifacts
 
-Full informational logic stack continued from quantum entanglement (Bell states Φ⁺).
+Deployable on commercial Linux hardware for banking/payment infrastructure.
 
-**Note:** Internal algorithms and full source engines are managed offline / privately. Public repo holds version tracking and deploy helpers only.
+Low-latency threat detection using entropy monitoring, deontic engine, and quantum-inspired mesh feedback.
