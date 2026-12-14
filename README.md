@@ -1,27 +1,28 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-## Latest: QPF v749 (2026-12-14)
+## Latest: QPF v750 (2026-12-14)
 
-**Multipartite Quantum Channel Capacity Fisher Mutual Adaptive Mesh Feedback (MQCCFMAMF)**
+**Quantum Fisher Information Multipartite Channel Capacity Mutual Adaptive Mesh Feedback (QFIMCCMMAMF)**
 + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite
-**with multipartite mutual information enrichment from quantum entanglement**
+**with multipartite Fisher information enrichment from quantum entanglement**
 + full informational logic stack (QSIL)
 
 ### Features
 - Low-latency entropy-based threat detection (~20 Hz, <50 ms detection)
 - Deployable on commercial Linux hardware
-- USB install in <30 minutes (`install_usb_v749.sh`)
+- USB install in <30 minutes (`install_usb_v750.sh`)
 - Official Czech protocol with diacritics
 - Deontic policy engine + observer effect / wave function collapse
 - PQC concepts (Kyber hybrid)
+- Multipartite Fisher information enrichment from quantum entanglement
 
 ### Deployment
 ```bash
-sudo bash install_usb_v749.sh
+sudo bash install_usb_v750.sh
 ```
 
-Service: `systemctl status sovereignmesh-pay`
-Logs: `journalctl -u sovereignmesh-pay -f`
+Service: `systemctl status sovereignmesh-firewall`
+Logs: `journalctl -u sovereignmesh-firewall -f`
 
-### Recommended next: v750
-Quantum Fisher Information Multipartite Mutual Channel Capacity Adaptive Mesh Feedback (QFIMMCCAMF) with multipartite Fisher information enrichment from quantum entanglement.
+### Recommended next: v751
+Multipartite Quantum Fisher Information Channel Capacity Mutual Adaptive Mesh Feedback (MQFICCMMAMF) with multipartite mutual information enrichment from quantum entanglement.
