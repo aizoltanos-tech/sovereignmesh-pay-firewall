@@ -1,8 +1,8 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-## Latest: QPF v745
+## Latest: QPF v747
 
-**Multipartite Quantum Channel Capacity Mutual Fisher Adaptive Mesh Feedback (MQCCMFAMF)**
+**Multipartite Quantum Fisher Information Channel Capacity Mutual Adaptive Mesh Feedback (MQFICCMMAMF)**
 
 + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite
 
@@ -11,8 +11,8 @@ with multipartite mutual information enrichment from quantum entanglement
 + full informational logic stack (QSIL)
 
 ### Files
-- `sovereignmesh_firewall_v745.py` - Daemon
-- `install_usb_v745.sh` - USB installer (<30 min on Linux)
+- `sovereignmesh_firewall_v747.py` - Daemon
+- `install_usb_v747.sh` - USB installer (<30 min on Linux)
 - Official Czech protocol PDF available in artifacts
 
 Deployable on commercial Linux hardware for banking/payment infrastructure.
