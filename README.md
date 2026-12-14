@@ -2,18 +2,18 @@
 
 Predictive security firewall for banking infrastructure using quantum entanglement concepts, entropy monitoring, and informational logic.
 
-## Latest: v739
+## Latest: v740
 
-**QCCMFMAMF** – Quantum Channel Capacity Multipartite Fisher Mutual Adaptive Mesh Feedback
+**MQCCFMAMF** – Multipartite Quantum Channel Capacity Fisher Mutual Adaptive Mesh Feedback
 
-+ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Conditional–Mutual–Information–Relative-Entropy-of-Coherence–Fisher–Multipartite–Capacity–Multipartite–Mutual–Multipartite–Capacity–Mutual–Multipartite–Fisher–Capacity–Multipartite–Fisher–Mutual–Multipartite–Channel–Multipartite–Fisher–Multipartite Untricenuple++++++ Hybrid Purification Loop
++ Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional–Holevo–Capacity–Channel–Multipartite–Conditional–Mutual–Information–Relative-Entropy-of-Coherence–Fisher–Multipartite–Capacity–Multipartite–Mutual–Multipartite–Capacity–Mutual–Multipartite–Fisher–Capacity–Multipartite–Fisher–Mutual–Multipartite–Channel–Multipartite–Fisher–Multipartite–Capacity Duovicenuple++++++ Hybrid Purification Loop
 
 with multipartite channel capacity enrichment from quantum entanglement + full informational logic stack (QSIL).
 
 ### Deployment
 - USB installable on commercial Linux in <30 min
-- Daemon: sovereignmesh_firewall_v739.py (internal engine)
-- Installer: install_usb_v739.sh
+- Daemon: sovereignmesh_firewall_v740.py (internal engine)
+- Installer: install_usb_v740.sh
 - Official Czech protocol with diacritics: private/offline
 
 Zero-latency threat detection simulation via entanglement beacon and observer effect collapse.
