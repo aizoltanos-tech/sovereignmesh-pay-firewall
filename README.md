@@ -11,7 +11,7 @@
 - Low-latency entropy-based threat detection (~20 Hz, <50 ms detection)
 - Deployable on commercial Linux hardware
 - USB install in <30 minutes (`install_usb_v749.sh`)
-- Official Czech protocol with diacritics: `SovereignMesh_Pay_QPF_v749_Uredni_Protokol_QTP_QSIL.pdf`
+- Official Czech protocol with diacritics
 - Deontic policy engine + observer effect / wave function collapse
 - PQC concepts (Kyber hybrid)
 
