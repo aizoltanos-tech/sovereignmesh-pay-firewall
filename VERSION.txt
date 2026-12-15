@@ -1,2 +1,2 @@
-QPF v733 completed [2026-12-13]
-QFIMCCMMAMF + Untricenuple++++++ Hybrid + multipartite Fisher enrichment + QSIL
+QPF v752 completed [2026-12-15]
+QCCMFMAMF + multipartite channel capacity enrichment from quantum entanglement + full informational logic stack (QSIL)
