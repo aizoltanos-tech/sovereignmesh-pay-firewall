@@ -1,35 +1,28 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-## Latest: QPF v772 (2026-12-16)
+SovereignMesh-Pay Predictive Security Firewall for global banking infrastructure. Entropy-based anomaly detection, deontic policy engine, low-latency Linux deployable from USB. PQC-ready.
 
-**Quantum Holevo Capacity Multipartite Tsallis Relative Entropy Adaptive Mesh Feedback (QHCMTREHAMF)**
-+ Rényi–Tsallis–Fisher–Conditional Mutual Information–Holevo–Coherent Sextuple Hybrid Purification Loop
-**with multipartite coherent information enrichment from quantum entanglement**
-+ full informational logic stack (QSIL)
+## Latest: QPF v775 (2026-12-16)
+
+**Multipartite Quantum Mutual Information Holevo Capacity Tsallis Adaptive Mesh Feedback (MQMIMHCTAMF)**
+
+* Rényi–Tsallis–Fisher–CMI–Holevo–Coherent–Mutual–Discord–Multipartite Nonuple Hybrid Purification Loop
+* multipartite mutual information enrichment from quantum entanglement
+* full informational logic stack (QSIL)
 
 ### Features
-- Low-latency entropy-based threat detection (~20 Hz, target <50 µs detection)
-- Deployable on commercial Linux hardware
-- USB install in <30 minutes (`install_usb_v772.sh`)
-- Official Czech protocol with diacritics
-- Deontic policy engine + observer effect / wave function collapse
-- PQC concepts (Kyber hybrid)
-- Tsallis relative entropy (q=1.5) for nonlinear anomaly sensitivity
-- Multipartite coherent information enrichment from quantum entanglement
-- Sextuple hybrid purification loop (Rényi + Tsallis + Fisher + CMI + Holevo + Coherent)
-- Full QSIL informational logic stack with Holevo capacity threshold and coherent information bounds
+* Low-latency entropy-based threat detection (~100 Hz demo, target <50 µs detection)
+* Deployable on commercial Linux hardware
+* USB install in <30 minutes (`install_usb_v775.sh`)
+* Official Czech protocol with diacritics
+* Deontic policy engine + observer effect / wave function collapse
 
 ### Deployment
 ```bash
-sudo bash install_usb_v772.sh
+sudo bash install_usb_v775.sh
 ```
 
 Service: `systemctl status sovereignmesh-qpf`
 Logs: `journalctl -u sovereignmesh-qpf -f`
 
-### Recommended next: v773
-Multipartite Quantum Holevo Capacity Tsallis Relative Entropy Adaptive Mesh Feedback (MQHCMTREHAMF) + Rényi–Tsallis–Fisher–Conditional Mutual Information–Holevo–Coherent–Mutual Septuple Hybrid Purification Loop with multipartite mutual information enrichment from quantum entanglement + full QSIL stack.
-
-Daemon: sovereignmesh_firewall_v772.py
-USB installer: install_usb_v772.sh
-Official protocol: SovereignMesh_Pay_QPF_v772_Uredni_Protokol_QTP_QSIL.pdf
+Official protocol: SovereignMesh_Pay_QPF_v775_Uredni_Protokol_QTP_QSIL.pdf
