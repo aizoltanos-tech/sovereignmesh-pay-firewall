@@ -1,2 +1,2 @@
-QPF v769 completed [2026-12-16]
-MQTREHCAMF + Rényi–Tsallis–CMI Triple Hybrid + multipartite Fisher enrichment from quantum entanglement + full informational logic stack (QSIL)
+QPF v797 completed [2026-12-18]
+QCCMMIRECDAMF + multipartite channel capacity enrichment from quantum entanglement + full informational logic stack (QSIL)
