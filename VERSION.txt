@@ -1,3 +1,3 @@
-v817
-QFIMMIMHCMREDTRECCCAMF + multipartite Fisher information + multipartite mutual information enrichment
+v818
+MQFIMMIMHCMREDTRECCCAMF + multipartite Fisher + multipartite mutual + multipartite coherent information enrichment
 Target latency <12 µs
