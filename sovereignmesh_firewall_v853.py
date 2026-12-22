@@ -1,0 +1,1 @@
+See local artifacts for full daemon – Quantum Fisher Information Multipartite Conditional Mutual Information Tsallis Relative Entropy of Coherence Holevo Capacity Adaptive Mesh Feedback (QFIMCMIMTRECHCAMF) + Multipartite Fisher Information Enrichment from Quantum Entanglement + full QSIL + QTP collapse.
