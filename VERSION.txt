@@ -1,3 +1,1 @@
-v831
-QFIMCCTAMF + multipartite Fisher information enrichment from quantum entanglement
-Target latency <7.5 µs
+v871-MQREDCMIRECAMF
