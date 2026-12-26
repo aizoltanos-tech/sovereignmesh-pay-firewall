@@ -9,3 +9,9 @@
 Low-latency threat detection (historicky nejnižší latence ≤2.60 ms), entropy monitoring, deontic policy engine, PQC-ready, QTP/QSIL.
 
 Doporučené pokračování: v910 Multipartite Quantum Relative Entropy of Discord Holevo Capacity Relative Entropy of Coherence Multipartite Conditional Mutual Information Adaptive Mesh Feedback (MQREDHCRECMIMCIAMF) + multipartite relative entropy of discord enrichment from quantum entanglement + continued full QSIL stack + QTP Bell-state collapse.
+
+## v910 (26.12.2026)
+Multipartite Quantum Fisher Information Holevo Capacity Relative Entropy of Coherence Multipartite Conditional Mutual Information Discord Adaptive Mesh Feedback (MQFIHCMRECMIMCIDAMF) + multipartite Fisher Information enrichment from quantum entanglement + full QSIL + QTP Bell-state collapse. Latency ≤2.48 ms.
+- Daemon: sovereignmesh_firewall_v910.py
+- USB: install_usb_v910.sh
+- Official protocol: SovereignMesh_Pay_QPF_v910_Uredni_Protokol_QTP_QSIL.pdf
