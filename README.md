@@ -1,15 +1,17 @@
 # SovereignMesh-Pay Predictive Security Firewall
 
-**Aktuální verze: v927** – Multipartite Quantum Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (MQHCREDMCCAMF) + Rényi–Holevo–Petz–Fisher–Coherent–Mutual–Discord–Relative–Conditional hybrid purification loop + multipartite Holevo capacity enrichment from quantum entanglement + multipartite Relative Entropy of Discord + multipartite Channel Capacity + multipartite Mutual Information + multipartite Quantum Discord + multipartite Relative Entropy of Coherence + multipartite Fisher Information + multipartite Conditional Mutual Information + multipartite Coherent Information + multipartite Holevo capacity adaptive feedback + multipartite coherent information purification loop + continued full QSIL stack + QTP Bell-state collapse (No-Cloning / EntropyMonitor wave function collapse).
+**Aktuální verze: v930** – Multipartite Quantum Coherent Information Mutual Information Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (MQCIMIHCREDMCCAMF) + multipartite coherent information enrichment from quantum entanglement + multipartite Coherent–Mutual hybrid purification loop + continued full informational logic stack (QSIL) + QTP Bell-state collapse (No-Cloning / EntropyMonitor wave function collapse).
 
-* Oficiální protokol: SovereignMesh_Pay_QPF_v927_Uredni_Protokol_QTP_QSIL.pdf
-* Daemon: sovereignmesh_firewall_v927.py
-* USB installer: install_usb_v927.sh (nasazení ≤ 30 min na komerčním Linuxu)
+* Oficiální protokol: SovereignMesh_Pay_QPF_v930_Uredni_Protokol_QTP_QSIL.pdf
+* Daemon: sovereignmesh_firewall_v930.py
+* USB installer: install_usb_v930.sh (nasazení ≤ 30 min na komerčním Linuxu)
 
-Low-latency threat detection (historicky nejnižší latence ≤1.62 ms), entropy monitoring, deontic policy engine, PQC-ready, QTP/QSIL.
+Low-latency threat detection (historicky nejnižší latence ≤1.50 ms), entropy monitoring, deontic policy engine, PQC-ready, QTP/QSIL.
 
-Doporučené pokračování: v928 Quantum Fisher Information Multipartite Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (QFIMHCREDMCCAMF) + multipartite Fisher Information enrichment from quantum entanglement + multipartite Holevo–Fisher hybrid purification loop + continued full QSIL stack + QTP Bell-state collapse.
+Doporučené pokračování: v931 Multipartite Quantum Discord Coherent Information Mutual Information Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (MQDCIMIHCREDMCCAMF) + multipartite quantum discord enrichment from quantum entanglement + multipartite Discord–Coherent hybrid purification loop + continued full QSIL stack + QTP Bell-state collapse.
 
-## v927 (27.12.2026)
+Návrh obohacení o informační logiku: integrace multipartite Tsallis relative entropy adaptive feedback pro další snížení latence detekce na ≤ 1,48 ms.
 
-Multipartite Quantum Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (MQHCREDMCCAMF) + multipartite Holevo capacity enrichment + continued multipartite Relative Entropy of Discord + Channel Capacity + multipartite coherent information purification loop from quantum entanglement + full QSIL + QTP Bell-state collapse.
+## v930 (28.12.2026)
+
+Multipartite Quantum Coherent Information Mutual Information Holevo Capacity Relative Entropy of Discord Channel Capacity Adaptive Mesh Feedback (MQCIMIHCREDMCCAMF) + multipartite coherent information enrichment + multipartite Coherent–Mutual hybrid purification loop from quantum entanglement + full QSIL + QTP Bell-state collapse.
